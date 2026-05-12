@@ -1,0 +1,6 @@
+{
+  "name": "Escrow Web App",
+  "description": "A Telegram Mini App interface for creating and managing escrow deals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
